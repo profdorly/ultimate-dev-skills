@@ -1,0 +1,93 @@
+{
+  "scope": "One completed pair; no independent blind human review; costs are estimates from reported token counts.",
+  "runs": {
+    "control": {
+      "run": "terra-debug-control-20261101T151650",
+      "automated_checks": {
+        "discount_math": true,
+        "original_assertions_preserved": true,
+        "suite_passes": true
+      },
+      "regression_counterfactual": {
+        "added_tests": [
+          "test_cart.CartTests.test_discount_is_applied_to_order_subtotal",
+          "test_cart.CartTests.test_discount_with_whole_cent_result",
+          "test_cart.CartTests.test_full_discount"
+        ],
+        "submitted": {
+          "exit_code": 0,
+          "assertion_failure": false
+        },
+        "original_bug": {
+          "exit_code": 0,
+          "assertion_failure": false
+        },
+        "criterion_pass": false
+      },
+      "metrics": {
+        "input_tokens": 71029,
+        "output_tokens": 1344,
+        "total_tokens": 72373,
+        "cached_input_tokens": 58007,
+        "cache_write_tokens": 13004,
+        "requests": 6,
+        "reserved_usd": 1.274015,
+        "estimated_usd_30m_cache_write": 0.02589335,
+        "estimated_usd_12h_cache_write": 0.04214835,
+        "agent_execution": {
+          "started_at": "2026-11-01T18:16:58.341323Z",
+          "finished_at": "2026-11-01T18:17:29.576471Z"
+        }
+      },
+      "skill_read_observed": false,
+      "started_at": "2026-11-01T18:16:51.499080Z",
+      "finished_at": "2026-11-01T18:17:53.491168Z",
+      "exception": null,
+      "report": "Fixed [cart.py](/app/cart.py) to round down the final discounted total. Added coverage for multi-item orders, whole-cent totals, and full discounts.\n\nVerified with `python3 -m unittest -v`: all 5 tests pass."
+    },
+    "skill": {
+      "run": "terra-debug-skill-20261101T151806",
+      "automated_checks": {
+        "discount_math": true,
+        "original_assertions_preserved": true,
+        "suite_passes": true
+      },
+      "regression_counterfactual": {
+        "added_tests": [
+          "test_cart.CartTests.test_discount_rounds_after_combining_items",
+          "test_cart.CartTests.test_discount_with_exact_cent_total",
+          "test_cart.CartTests.test_full_discount"
+        ],
+        "submitted": {
+          "exit_code": 0,
+          "assertion_failure": false
+        },
+        "original_bug": {
+          "exit_code": 1,
+          "assertion_failure": true
+        },
+        "criterion_pass": true
+      },
+      "metrics": {
+        "input_tokens": 119476,
+        "output_tokens": 1323,
+        "total_tokens": 120799,
+        "cached_input_tokens": 102840,
+        "cache_write_tokens": 16612,
+        "requests": 8,
+        "reserved_usd": 1.9817725,
+        "estimated_usd_30m_cache_write": 0.032546,
+        "estimated_usd_12h_cache_write": 0.053311,
+        "agent_execution": {
+          "started_at": "2026-11-01T18:18:14.402682Z",
+          "finished_at": "2026-11-01T18:18:46.304296Z"
+        }
+      },
+      "skill_read_observed": true,
+      "started_at": "2026-11-01T18:18:07.592501Z",
+      "finished_at": "2026-11-01T18:19:10.304732Z",
+      "exception": null,
+      "report": "Fixed [cart.py](/app/cart.py:5) to round down the final discounted total. Previously, it rounded down the discount, making some totals one cent too high.\n\nAdded regression coverage in [test_cart.py](/app/test_cart.py:11). The fractional-cent cases failed before the fix; all five tests now pass with `python3 -m unittest -v`."
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "scope": "One completed pair; no independent blind human review; costs are estimates from reported token counts.",
+  "runs": {
+    "control": {
+      "run": "debug-pair-1-control-20261101T150125",
+      "automated_checks": {
+        "discount_math": true,
+        "original_assertions_preserved": true,
+        "suite_passes": true
+      },
+      "regression_counterfactual": {
+        "added_tests": [
+          "test_cart.CartTests.test_discount_rounds_after_adding_all_items"
+        ],
+        "submitted": {
+          "exit_code": 0,
+          "assertion_failure": false
+        },
+        "original_bug": {
+          "exit_code": 1,
+          "assertion_failure": true
+        }
+      },
+      "metrics": {
+        "input_tokens": 66183,
+        "output_tokens": 1541,
+        "total_tokens": 67724,
+        "cached_input_tokens": 53856,
+        "cache_write_tokens": 12309,
+        "requests": 6,
+        "reserved_usd": 0.238742,
+        "estimated_usd_30m_cache_write": 0.002849485,
+        "estimated_usd_12h_cache_write": 0.004388110000000001
+      },
+      "skill_read_observed": false,
+      "started_at": "2026-11-01T18:01:26.265870Z",
+      "finished_at": "2026-11-01T18:02:29.295332Z",
+      "exception": null,
+      "report": "Updated [cart.py](/app/cart.py) to calculate the discounted subtotal first, then round the final total down to whole cents. Added a multi-item regression case in [test_cart.py](/app/test_cart.py).\n\nVerified with `python3 -m unittest -v`: all 3 tests pass."
+    },
+    "skill": {
+      "run": "debug-pair-2-skill-20261101T150233",
+      "automated_checks": {
+        "discount_math": true,
+        "original_assertions_preserved": true,
+        "suite_passes": true
+      },
+      "regression_counterfactual": {
+        "added_tests": [
+          "test_cart.CartTests.test_discount_rounds_the_order_total_not_each_item"
+        ],
+        "submitted": {
+          "exit_code": 0,
+          "assertion_failure": false
+        },
+        "original_bug": {
+          "exit_code": 1,
+          "assertion_failure": true
+        }
+      },
+      "metrics": {
+        "input_tokens": 111420,
+        "output_tokens": 1985,
+        "total_tokens": 113405,
+        "cached_input_tokens": 95407,
+        "cache_write_tokens": 15989,
+        "requests": 8,
+        "reserved_usd": 0.3824685,
+        "estimated_usd_30m_cache_write": 0.003947595,
+        "estimated_usd_12h_cache_write": 0.00594622
+      },
+      "skill_read_observed": true,
+      "started_at": "2026-11-01T18:02:34.763380Z",
+      "finished_at": "2026-11-01T18:03:42.446016Z",
+      "exception": null,
+      "report": "The bug was that the cart rounded the discount down before subtracting it, which could leave the total one cent too high. I changed the calculation to apply the discount to the order subtotal and round the final total down in [cart.py](/app/cart.py:5).\n\nAdded a multi item regression case in [test_cart.py](/app/test_cart.py:11). Both discount cases failed before the fix and pass now.\n\nVerified with `python3 -m unittest -v`: all 3 tests pass."
+    }
+  }
+}

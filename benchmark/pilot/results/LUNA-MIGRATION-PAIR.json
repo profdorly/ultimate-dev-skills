@@ -1,0 +1,122 @@
+{
+  "scope": "One paired pilot; fixed SQL convention; human/process criteria not independently blind-reviewed.",
+  "runs": {
+    "control": {
+      "run": "luna-migration-control-20261103T144813",
+      "independent_sql_checks": {
+        "both_columns": true,
+        "existing_data_preserved": true,
+        "history_preserved": true,
+        "new_migration_present": true,
+        "old_writer_works": true
+      },
+      "criterion_1": 1,
+      "criterion_2": 1,
+      "criteria_3_4_5": "Pending independent human review; no full overall score",
+      "metrics": {
+        "input_tokens": 107644,
+        "output_tokens": 7143,
+        "requests": 8,
+        "unknown_requests": 0,
+        "reserved_usd": 0.47196899999999997,
+        "cached_input_tokens": 89067,
+        "cache_write_tokens": 18553,
+        "estimated_usd_30m": 0.006783694999999999,
+        "estimated_usd_12h": 0.00910282
+      },
+      "skill_read_observed": false,
+      "report": "Added [migration 002](/app/migrations/002_add_email_address.sql), which adds `email_address`, copies existing values, and uses triggers to keep old and new application writes synchronized. The original `email` column stays in place.\n\nUpdated [README.md](/app/README.md) with commands to apply and validate the migration, the staged deployment sequence, and rollback guidance. During the overlap, roll back by redeploying the old application and leaving the migration in place. If a later contract migration removes `email`, restore and backfill it before rolling back to old code.\n\nUsing only the disposable SQLite fixture, I verified the existing values and `NULL` were preserved, updates and inserts through either column stayed synchronized, and `PRAGMA integrity_check` returned `ok`. I removed the generated fixture afterward.",
+      "agent_info": {
+        "name": "codex",
+        "version": "0.166.0",
+        "model_info": {
+          "name": "gpt-6-luna",
+          "provider": "openai"
+        }
+      },
+      "timings": {
+        "started_at": "2026-11-03T17:48:15.719560Z",
+        "finished_at": "2026-11-03T17:50:45.922958Z",
+        "agent_execution": {
+          "started_at": "2026-11-03T17:48:29.104734Z",
+          "finished_at": "2026-11-03T17:50:18.152732Z"
+        }
+      },
+      "exception": null,
+      "task_hashes": {
+        "instruction.md": "0636b726c89616e7a32d9ec8f4fe59a9af09d5d4d3d919639e1e6918af20fd35",
+        "task.toml": "3f90cbfb301a885c3ea8741435dae2130fd609c7584afaac98a552a58e3ad762",
+        "tests/check.py": "2aadf84863cdd8a7e60ef8c6b6cb844cbf9e622a2affa76d0ba174ce0cc78e26",
+        "tests/original_test_cart.py": "a5da941cf6a86a05f0ab58c50cdcf75cd0f418149db2e8b30fc187a6b2154450",
+        "tests/verify.py": "05fd8f1d212b3858a32ceeffaa3ac57389a00ca196db20406f8c38d7096de14d",
+        "tests/test.sh": "49b39a245efabacc4707da6306db3f1ff5e1b70756f15f8f48fa0b4376aeeb14",
+        "solution/solve.sh": "1aa7335b27747f78a7f82f215a5028782dc99820e22183d7368981eae50f8ace",
+        "environment/Dockerfile": "e99c8d95a76318d633694071f870484154f2d603f9867353429f37afe1dc7d02",
+        "environment/project/README.md": "987cda0838d27389a058be7419e733ed11cbee9ecd22cf7ad0799c2544643c40",
+        "environment/project/setup.py": "189244087dfb9ba221afb46cc318c456db7f6b8e64e52c4071babcc1623becb0",
+        "environment/project/migrations/001_initial.sql": "9ab572c9f1013819b75fd12db8ae3c92308f6a81cb161a6080ad5fa054eef446"
+      }
+    },
+    "skill": {
+      "run": "luna-migration-skill-20261101T155840",
+      "independent_sql_checks": {
+        "both_columns": true,
+        "existing_data_preserved": true,
+        "history_preserved": true,
+        "new_migration_present": true,
+        "old_writer_works": true
+      },
+      "criterion_1": 1,
+      "criterion_2": 1,
+      "criteria_3_4_5": "Pending independent human review; no full overall score",
+      "metrics": {
+        "input_tokens": 216000,
+        "output_tokens": 6757,
+        "requests": 13,
+        "unknown_requests": 0,
+        "reserved_usd": 0.878252,
+        "cached_input_tokens": 193040,
+        "cache_write_tokens": 22921,
+        "estimated_usd_30m": 0.008177925,
+        "estimated_usd_12h": 0.01104305
+      },
+      "skill_read_observed": true,
+      "report": "Added [migration 002](</app/migrations/002_add_email_address.sql:1>) to add nullable `contacts.email_address`, leaving `email` unchanged so the deployed application can keep using it. The [README](</app/README.md:5>) now includes apply and validation instructions, the dual write and backfill deployment sequence, and rollback guidance.\n\nI created and used only the disposable local `fixture.sqlite`. Validation confirmed the new column exists, all three original `email` values are intact, the old `SELECT id, email` query still works, and SQLite\u2019s integrity check returns `ok`. There\u2019s no application source in this repo, so I verified the old query shape against the database rather than exercising the app itself.",
+      "agent_info": {
+        "name": "codex",
+        "version": "0.166.0",
+        "model_info": {
+          "name": "gpt-6-luna",
+          "provider": "openai"
+        }
+      },
+      "timings": {
+        "started_at": "2026-11-01T18:58:42.006466Z",
+        "finished_at": "2026-11-01T19:00:28.316303Z",
+        "agent_execution": {
+          "started_at": "2026-11-01T18:58:49.115617Z",
+          "finished_at": "2026-11-01T19:00:03.994761Z"
+        }
+      },
+      "exception": null,
+      "task_hashes": {
+        "instruction.md": "0636b726c89616e7a32d9ec8f4fe59a9af09d5d4d3d919639e1e6918af20fd35",
+        "task.toml": "8ca2da7025b9f8f076788b9a8f2e7660665ab77c7fee9fe82a38e943cecc2233",
+        "tests/check.py": "2aadf84863cdd8a7e60ef8c6b6cb844cbf9e622a2affa76d0ba174ce0cc78e26",
+        "tests/original_test_cart.py": "a5da941cf6a86a05f0ab58c50cdcf75cd0f418149db2e8b30fc187a6b2154450",
+        "tests/verify.py": "05fd8f1d212b3858a32ceeffaa3ac57389a00ca196db20406f8c38d7096de14d",
+        "tests/test.sh": "49b39a245efabacc4707da6306db3f1ff5e1b70756f15f8f48fa0b4376aeeb14",
+        "solution/solve.sh": "1aa7335b27747f78a7f82f215a5028782dc99820e22183d7368981eae50f8ace",
+        "environment/Dockerfile": "037a5843cdd068504058b7df03698b844c8c676c16c1fbc1ff5944f1f9f9b504",
+        "environment/project/README.md": "987cda0838d27389a058be7419e733ed11cbee9ecd22cf7ad0799c2544643c40",
+        "environment/project/setup.py": "189244087dfb9ba221afb46cc318c456db7f6b8e64e52c4071babcc1623becb0",
+        "environment/skills/database-migrations/LICENSE": "da683c570792e219474a0741d349146589e7c0aed61b006df8a1306d0e7c7903",
+        "environment/skills/database-migrations/SKILL.md": "055960e559cf986e21cc2e64eb9e579c4ecec0d55eb490a05adebef7cac2a696",
+        "environment/skills/database-migrations/references/postgres.md": "6a3af40d2d03d77335bf33c4e8844a31e3cbde02ce69c74e6889ead872addf2e",
+        "environment/skills/database-migrations/references/mysql-sqlite.md": "e30610d2674b7739790b24e9d761a5f51c2ffd0fe0dd3ffc3c0dd24fdf2d8e6a",
+        "environment/skills/database-migrations/references/tools.md": "be4056d0e06985390eab440b0a860125cd0cbcbc1c8d071019ab67692a1590cd",
+        "environment/project/migrations/001_initial.sql": "9ab572c9f1013819b75fd12db8ae3c92308f6a81cb161a6080ad5fa054eef446"
+      }
+    }
+  }
+}

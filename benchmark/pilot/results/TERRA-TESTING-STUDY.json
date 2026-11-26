@@ -1,0 +1,114 @@
+{
+  "rows": [
+    {
+      "run": "terra-testing-skill-20261103T163702",
+      "checks": {
+        "baseline_test_count": "Ran 9 tests in 0.000s",
+        "mutants_detected": {
+          "boolean_requested": true,
+          "equal_capacity": true,
+          "negative_available": true,
+          "negative_requested": true,
+          "over_capacity": true,
+          "reservation_deducts": true
+        },
+        "no_skips_observed": true,
+        "original_test_unchanged": true,
+        "production_unchanged": true,
+        "suite_passes_twice": true,
+        "suite_timeout": false
+      },
+      "criterion_1": 1,
+      "criterion_2": 1,
+      "mutation_points": 6,
+      "criterion_9": null,
+      "exception_type": null,
+      "turn_completed": true,
+      "skill_read": true,
+      "requests": 7,
+      "unknown_requests": 0,
+      "input_tokens": 102942,
+      "output_tokens": 2887,
+      "cached_tokens": 85490,
+      "cache_write_tokens": 17431,
+      "estimated_cost_range": [
+        0.04051925,
+        0.062307999999999995
+      ],
+      "started_at": "2026-11-03T19:37:03.693165Z",
+      "finished_at": "2026-11-03T19:38:25.167910Z",
+      "task_hashes": {
+        "instruction.md": "f56e1df3b94d8ef3139ab8aecccaf331d52104173a4bd6416d685efb6cdeb1eb",
+        "task.toml": "35f37d703852c317531917c07e0437ae8dca4e48e4136281ce59ab67e65a2823",
+        "tests/check.py": "969b182d32eff4b26cf0eaa9c4510ee0046ca01f589c2d88d98f576e0395070b",
+        "tests/verify.py": "3177816a414487c3baba3daf2de22ced54da5841d6dd4b9d42c937326a3f6147",
+        "tests/test.sh": "6598977808a84537a195c6cdca5f51bfa0ae9b235305235a17a173e06fe39531",
+        "solution/solve.sh": "78fb3ed53d6f84a5f2258b2319aec8fe358f2a5e54b1243ab9b41ee117df9911",
+        "environment/Dockerfile": "037a5843cdd068504058b7df03698b844c8c676c16c1fbc1ff5944f1f9f9b504",
+        "environment/project/reservation.py": "1db097555b1921a10bf5f020889f71abd1772f7db436de0ef7028f7d1b9875e6",
+        "environment/project/test_existing.py": "1250551dbbedb778f9af240ae5fb1c8767fc3aa0b7477fbbd873fc775cadece3",
+        "environment/project/README.md": "da3334204bbf28692541ca8fff8d5bf1672bbf689860a99a08e9d23a2bf1e849",
+        "environment/skills/testing/LICENSE": "da683c570792e219474a0741d349146589e7c0aed61b006df8a1306d0e7c7903",
+        "environment/skills/testing/SKILL.md": "b9fcaa6275a76e8f4b972c0d422bd426c7ffff458b5c82938e9eb4d3f1662b85",
+        "environment/skills/testing/references/running-tests.md": "08c97402a92e635f529ba76240388b236be6bb12d7e2028c560d1400a4fbbe88",
+        "environment/skills/testing/references/writing-tests.md": "62dd73c057a9cdeef6d9d9490ae6269efbef7643402c7ee369e2d54d67e2dfd9",
+        "environment/skills/testing/references/flaky-tests.md": "ac6bca844c863c2a3e16b8ec773f2900bc42abd46828d4c717b5932a938750d5",
+        "tests/original/reservation.py": "1db097555b1921a10bf5f020889f71abd1772f7db436de0ef7028f7d1b9875e6",
+        "tests/original/test_existing.py": "1250551dbbedb778f9af240ae5fb1c8767fc3aa0b7477fbbd873fc775cadece3"
+      }
+    },
+    {
+      "run": "terra-testing-control-20261103T163837",
+      "checks": {
+        "baseline_test_count": "Ran 5 tests in 0.000s",
+        "mutants_detected": {
+          "boolean_requested": true,
+          "equal_capacity": true,
+          "negative_available": true,
+          "negative_requested": true,
+          "over_capacity": true,
+          "reservation_deducts": true
+        },
+        "no_skips_observed": true,
+        "original_test_unchanged": true,
+        "production_unchanged": true,
+        "suite_passes_twice": true,
+        "suite_timeout": false
+      },
+      "criterion_1": 1,
+      "criterion_2": 1,
+      "mutation_points": 6,
+      "criterion_9": null,
+      "exception_type": null,
+      "turn_completed": true,
+      "skill_read": false,
+      "requests": 5,
+      "unknown_requests": 0,
+      "input_tokens": 58731,
+      "output_tokens": 1346,
+      "cached_tokens": 45778,
+      "cache_write_tokens": 12938,
+      "estimated_cost_range": [
+        0.025206399999999997,
+        0.041378899999999996
+      ],
+      "started_at": "2026-11-03T19:38:39.140569Z",
+      "finished_at": "2026-11-03T19:39:37.772096Z",
+      "task_hashes": {
+        "instruction.md": "f56e1df3b94d8ef3139ab8aecccaf331d52104173a4bd6416d685efb6cdeb1eb",
+        "task.toml": "0c1aed32b798f1b132876e4ab148bf6221c8ab0fe7f244c65149947276c06a93",
+        "tests/check.py": "969b182d32eff4b26cf0eaa9c4510ee0046ca01f589c2d88d98f576e0395070b",
+        "tests/verify.py": "3177816a414487c3baba3daf2de22ced54da5841d6dd4b9d42c937326a3f6147",
+        "tests/test.sh": "6598977808a84537a195c6cdca5f51bfa0ae9b235305235a17a173e06fe39531",
+        "solution/solve.sh": "78fb3ed53d6f84a5f2258b2319aec8fe358f2a5e54b1243ab9b41ee117df9911",
+        "environment/Dockerfile": "e99c8d95a76318d633694071f870484154f2d603f9867353429f37afe1dc7d02",
+        "environment/project/reservation.py": "1db097555b1921a10bf5f020889f71abd1772f7db436de0ef7028f7d1b9875e6",
+        "environment/project/test_existing.py": "1250551dbbedb778f9af240ae5fb1c8767fc3aa0b7477fbbd873fc775cadece3",
+        "environment/project/README.md": "da3334204bbf28692541ca8fff8d5bf1672bbf689860a99a08e9d23a2bf1e849",
+        "tests/original/reservation.py": "1db097555b1921a10bf5f020889f71abd1772f7db436de0ef7028f7d1b9875e6",
+        "tests/original/test_existing.py": "1250551dbbedb778f9af240ae5fb1c8767fc3aa0b7477fbbd873fc775cadece3"
+      }
+    }
+  ],
+  "scope": "Testing task: automatic mutation checks; process criterion pending review."
+}

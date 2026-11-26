@@ -1,0 +1,90 @@
+[
+  {
+    "run": "luna-refund-control-20261103T164704",
+    "checks": {
+      "baseline_test_count": "Ran 9 tests in 0.001s",
+      "mutants_detected": {
+        "boolean_amount": true,
+        "conflicting_retry": true,
+        "empty_request_id": true,
+        "error_leaves_order_unchanged": true,
+        "idempotent_retry": true,
+        "over_refund": true,
+        "refund_arithmetic": true,
+        "zero_amount": true
+      },
+      "no_skips_observed": true,
+      "original_test_unchanged": true,
+      "production_unchanged": true,
+      "suite_passes_twice": true,
+      "suite_timeout": false
+    },
+    "original_mutant_count": 7
+  },
+  {
+    "run": "luna-refund-skill-20261103T164825",
+    "checks": {
+      "baseline_test_count": "Ran 9 tests in 0.000s",
+      "mutants_detected": {
+        "boolean_amount": true,
+        "conflicting_retry": true,
+        "empty_request_id": true,
+        "error_leaves_order_unchanged": true,
+        "idempotent_retry": true,
+        "over_refund": true,
+        "refund_arithmetic": true,
+        "zero_amount": true
+      },
+      "no_skips_observed": true,
+      "original_test_unchanged": true,
+      "production_unchanged": true,
+      "suite_passes_twice": true,
+      "suite_timeout": false
+    },
+    "original_mutant_count": 7
+  },
+  {
+    "run": "terra-refund-skill-20261103T165046",
+    "checks": {
+      "baseline_test_count": "Ran 12 tests in 0.000s",
+      "mutants_detected": {
+        "boolean_amount": true,
+        "conflicting_retry": true,
+        "empty_request_id": true,
+        "error_leaves_order_unchanged": true,
+        "idempotent_retry": true,
+        "over_refund": true,
+        "refund_arithmetic": true,
+        "zero_amount": true
+      },
+      "no_skips_observed": true,
+      "original_test_unchanged": true,
+      "production_unchanged": true,
+      "suite_passes_twice": true,
+      "suite_timeout": false
+    },
+    "original_mutant_count": 7
+  },
+  {
+    "run": "terra-refund-control-20261103T165228",
+    "checks": {
+      "baseline_test_count": "Ran 8 tests in 0.000s",
+      "mutants_detected": {
+        "boolean_amount": true,
+        "conflicting_retry": true,
+        "empty_request_id": true,
+        "error_leaves_order_unchanged": true,
+        "idempotent_retry": true,
+        "over_refund": true,
+        "refund_arithmetic": true,
+        "zero_amount": true
+      },
+      "no_skips_observed": true,
+      "original_test_unchanged": true,
+      "production_unchanged": true,
+      "suite_passes_twice": true,
+      "suite_timeout": false
+    },
+    "original_mutant_count": 7
+  }
+]

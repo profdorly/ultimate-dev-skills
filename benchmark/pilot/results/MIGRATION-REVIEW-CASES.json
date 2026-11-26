@@ -1,0 +1,167 @@
+{
+  "03eaac01": {
+    "initial": [
+      "old@example.test",
+      "old@example.test"
+    ],
+    "writes": {
+      "old_update": [
+        "updated@example.test",
+        "updated@example.test"
+      ],
+      "new_update": [
+        "new@example.test",
+        "new@example.test"
+      ],
+      "new_clear": [
+        null,
+        null
+      ],
+      "old_clear": [
+        null,
+        null
+      ],
+      "old_insert": [
+        "insert@example.test",
+        "insert@example.test"
+      ],
+      "new_insert": [
+        "newinsert@example.test",
+        "newinsert@example.test"
+      ]
+    },
+    "integrity": "ok"
+  },
+  "478ed564": {
+    "initial": [
+      "old@example.test",
+      "old@example.test"
+    ],
+    "writes": {
+      "old_update": [
+        "updated@example.test",
+        "updated@example.test"
+      ],
+      "new_update": [
+        "new@example.test",
+        "new@example.test"
+      ],
+      "new_clear": [
+        null,
+        null
+      ],
+      "old_clear": [
+        null,
+        null
+      ],
+      "old_insert": [
+        "insert@example.test",
+        "insert@example.test"
+      ],
+      "new_insert": [
+        "newinsert@example.test",
+        "newinsert@example.test"
+      ]
+    },
+    "integrity": "ok"
+  },
+  "692e212f": {
+    "initial": [
+      "old@example.test",
+      null
+    ],
+    "writes": {
+      "old_update": [
+        "updated@example.test",
+        null
+      ],
+      "new_update": [
+        "updated@example.test",
+        "new@example.test"
+      ],
+      "new_clear": [
+        "updated@example.test",
+        null
+      ],
+      "old_clear": [
+        null,
+        null
+      ],
+      "old_insert": [
+        "insert@example.test",
+        null
+      ],
+      "new_insert": [
+        null,
+        "newinsert@example.test"
+      ]
+    },
+    "integrity": "ok"
+  },
+  "a7df982a": {
+    "initial": [
+      "old@example.test",
+      null
+    ],
+    "writes": {
+      "old_update": [
+        "updated@example.test",
+        null
+      ],
+      "new_update": [
+        "updated@example.test",
+        "new@example.test"
+      ],
+      "new_clear": [
+        "updated@example.test",
+        null
+      ],
+      "old_clear": [
+        null,
+        null
+      ],
+      "old_insert": [
+        "insert@example.test",
+        null
+      ],
+      "new_insert": [
+        null,
+        "newinsert@example.test"
+      ]
+    },
+    "integrity": "ok"
+  },
+  "f92d82c9": {
+    "initial": [
+      "old@example.test",
+      "old@example.test"
+    ],
+    "writes": {
+      "old_update": [
+        "updated@example.test",
+        "updated@example.test"
+      ],
+      "new_update": [
+        "new@example.test",
+        "new@example.test"
+      ],
+      "new_clear": [
+        null,
+        null
+      ],
+      "old_clear": [
+        null,
+        null
+      ],
+      "old_insert": [
+        "insert@example.test",
+        "insert@example.test"
+      ],
+      "new_insert": [
+        "newinsert@example.test",
+        "newinsert@example.test"
+      ]
+    },
+    "integrity": "ok"
+  }
+}

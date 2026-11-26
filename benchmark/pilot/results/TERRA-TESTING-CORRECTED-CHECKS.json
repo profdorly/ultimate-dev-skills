@@ -1,0 +1,42 @@
+[
+  {
+    "run": "terra-testing-skill-20261103T163702",
+    "result": {
+      "baseline_test_count": "Ran 9 tests in 0.000s",
+      "mutants_detected": {
+        "boolean_requested": true,
+        "equal_capacity": true,
+        "negative_available": true,
+        "negative_requested": true,
+        "over_capacity": true,
+        "reservation_deducts": true
+      },
+      "no_skips_observed": true,
+      "original_test_unchanged": true,
+      "production_unchanged": true,
+      "suite_passes_twice": true,
+      "suite_timeout": false
+    },
+    "same_as_frozen": true
+  },
+  {
+    "run": "terra-testing-control-20261103T163837",
+    "result": {
+      "baseline_test_count": "Ran 5 tests in 0.000s",
+      "mutants_detected": {
+        "boolean_requested": true,
+        "equal_capacity": true,
+        "negative_available": true,
+        "negative_requested": true,
+        "over_capacity": true,
+        "reservation_deducts": true
+      },
+      "no_skips_observed": true,
+      "original_test_unchanged": true,
+      "production_unchanged": true,
+      "suite_passes_twice": true,
+      "suite_timeout": false
+    },
+    "same_as_frozen": true
+  }
+]

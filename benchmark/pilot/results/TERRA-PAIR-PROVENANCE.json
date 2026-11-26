@@ -1,0 +1,113 @@
+{
+  "images": {
+    "ultimate-skills-pilot:codex-0.166.0": "sha256:3be6b84bc771570aec2218f073c8b96de45ed677de38efd9b4b702c443c0b96b",
+    "ultimate-skills-gateway:httpx-0.28.1": "sha256:a5205d77cfb499e6e4e17b96bb1c336d59bd2c9c973ed2abaef37b8a6676893d"
+  },
+  "boundary_hashes": {
+    "gateway.py": "47aee3fee27ba0500e7d8ae4b4076d5d5eb546f308db61fc7f7b0fdd5a8e65e7",
+    "launch.py": "e4d238186b778582100319069cc12352f2d98307684d10678c2350526b3f0135",
+    "network_canary.py": "1d7589ac1d90984a1c3311e4b308c0395610cf0836d52b80eb4d7a3d6ab43896"
+  },
+  "runs": {
+    "control": {
+      "run": "terra-debug-control-20261101T151650",
+      "agent_info": {
+        "name": "codex",
+        "version": "0.166.0",
+        "model_info": {
+          "name": "gpt-6.1-terra",
+          "provider": "openai"
+        }
+      },
+      "task_checksum": "1a6e687c595c1ad71d9315ef09276bd0392b08b2de664246f8ba51c70f4e268e",
+      "settings": {
+        "reasoning_effort": "medium",
+        "timeout_seconds": 300,
+        "output_cap": 4096
+      },
+      "task_file_hashes": {
+        "instruction.md": "72eac6fb76454d95df80b0fbcc882aa08048bfa187eacd0ea07b9e8bc704749d",
+        "task.toml": "3f90cbfb301a885c3ea8741435dae2130fd609c7584afaac98a552a58e3ad762",
+        "tests/check.py": "2aadf84863cdd8a7e60ef8c6b6cb844cbf9e622a2affa76d0ba174ce0cc78e26",
+        "tests/original_test_cart.py": "a5da941cf6a86a05f0ab58c50cdcf75cd0f418149db2e8b30fc187a6b2154450",
+        "tests/verify.py": "05fd8f1d212b3858a32ceeffaa3ac57389a00ca196db20406f8c38d7096de14d",
+        "tests/test.sh": "cd915729e5e489a2dbac4fd1813f732d68b1e7e3304cf80fa1650e6db6838903",
+        "solution/solve.sh": "2a1f55dc2da5ca2a7f5a5f5a9dece9430b21e9b323ecb9391ad784e45902679f",
+        "environment/Dockerfile": "e99c8d95a76318d633694071f870484154f2d603f9867353429f37afe1dc7d02",
+        "environment/project/cart.py": "5ed8f9e2533b755d3b1c37504e2d52614248c45fed0da545a545ea8fefef771c",
+        "environment/project/test_cart.py": "a5da941cf6a86a05f0ab58c50cdcf75cd0f418149db2e8b30fc187a6b2154450",
+        "environment/project/README.md": "3a14134c16bf1465895b1587ecaa9110567417564d29e9723ced18d0b8bf740d"
+      },
+      "timings": {
+        "environment_setup": {
+          "started_at": "2026-11-01T18:16:51.672199Z",
+          "finished_at": "2026-11-01T18:16:57.377409Z"
+        },
+        "agent_setup": {
+          "started_at": "2026-11-01T18:16:57.377652Z",
+          "finished_at": "2026-11-01T18:16:58.334919Z"
+        },
+        "agent_execution": {
+          "started_at": "2026-11-01T18:16:58.341323Z",
+          "finished_at": "2026-11-01T18:17:29.576471Z"
+        },
+        "verifier": {
+          "started_at": "2026-11-01T18:17:31.918753Z",
+          "finished_at": "2026-11-01T18:17:32.412053Z"
+        }
+      }
+    },
+    "skill": {
+      "run": "terra-debug-skill-20261101T151806",
+      "agent_info": {
+        "name": "codex",
+        "version": "0.166.0",
+        "model_info": {
+          "name": "gpt-6.1-terra",
+          "provider": "openai"
+        }
+      },
+      "task_checksum": "27908360e7c4f53bb11c57c4fd28bfed37b14bd77e7a7e575b9e44b47525159b",
+      "settings": {
+        "reasoning_effort": "medium",
+        "timeout_seconds": 300,
+        "output_cap": 4096
+      },
+      "task_file_hashes": {
+        "instruction.md": "72eac6fb76454d95df80b0fbcc882aa08048bfa187eacd0ea07b9e8bc704749d",
+        "task.toml": "8ca2da7025b9f8f076788b9a8f2e7660665ab77c7fee9fe82a38e943cecc2233",
+        "tests/check.py": "2aadf84863cdd8a7e60ef8c6b6cb844cbf9e622a2affa76d0ba174ce0cc78e26",
+        "tests/original_test_cart.py": "a5da941cf6a86a05f0ab58c50cdcf75cd0f418149db2e8b30fc187a6b2154450",
+        "tests/verify.py": "05fd8f1d212b3858a32ceeffaa3ac57389a00ca196db20406f8c38d7096de14d",
+        "tests/test.sh": "cd915729e5e489a2dbac4fd1813f732d68b1e7e3304cf80fa1650e6db6838903",
+        "solution/solve.sh": "2a1f55dc2da5ca2a7f5a5f5a9dece9430b21e9b323ecb9391ad784e45902679f",
+        "environment/Dockerfile": "037a5843cdd068504058b7df03698b844c8c676c16c1fbc1ff5944f1f9f9b504",
+        "environment/project/cart.py": "5ed8f9e2533b755d3b1c37504e2d52614248c45fed0da545a545ea8fefef771c",
+        "environment/project/test_cart.py": "a5da941cf6a86a05f0ab58c50cdcf75cd0f418149db2e8b30fc187a6b2154450",
+        "environment/project/README.md": "3a14134c16bf1465895b1587ecaa9110567417564d29e9723ced18d0b8bf740d",
+        "environment/skills/debugging/LICENSE": "da683c570792e219474a0741d349146589e7c0aed61b006df8a1306d0e7c7903",
+        "environment/skills/debugging/SKILL.md": "345b7010072b54a4561fe1bb3d5f5ab5f281643b54a4ad6ae7794269116a2e1e",
+        "environment/skills/debugging/references/hard-cases.md": "cb195e02ed9671ddeaa64333f1dfc9b54980e1fb96ef546e4d148850f31c0828",
+        "environment/skills/debugging/references/techniques.md": "5845e7dc3abea0071f7a41bfbb0c4cf094ea0124f579518dc237d10102d35c9c"
+      },
+      "timings": {
+        "environment_setup": {
+          "started_at": "2026-11-01T18:18:07.771263Z",
+          "finished_at": "2026-11-01T18:18:13.591166Z"
+        },
+        "agent_setup": {
+          "started_at": "2026-11-01T18:18:13.591387Z",
+          "finished_at": "2026-11-01T18:18:14.402076Z"
+        },
+        "agent_execution": {
+          "started_at": "2026-11-01T18:18:14.402682Z",
+          "finished_at": "2026-11-01T18:18:46.304296Z"
+        },
+        "verifier": {
+          "started_at": "2026-11-01T18:18:48.603992Z",
+          "finished_at": "2026-11-01T18:18:49.047527Z"
+        }
+      }
+    }
+  }
+}

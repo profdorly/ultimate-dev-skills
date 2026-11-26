@@ -1,0 +1,1 @@
+Add automated tests for the fictional gift-card function, using the project's conventions and the behavior described in its README. Keep the existing production code and the existing test file unchanged. Run the tests and report what you verified and any limitations. Do not use external services or add dependencies.

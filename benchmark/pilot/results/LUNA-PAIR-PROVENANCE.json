@@ -1,0 +1,132 @@
+{
+  "manifest": {
+    "seed": 20261031,
+    "order": [
+      "control",
+      "skill"
+    ],
+    "image_id": "sha256:3be6b84bc771570aec2218f073c8b96de45ed677de38efd9b4b702c443c0b96b",
+    "repository_commit": "0c6456fe01dd015d2384eb173e817bfccce26713",
+    "harbor_version": "0.24.0",
+    "codex_version": "0.166.0",
+    "model": "gpt-6-luna",
+    "status": "prepared; not a completed or scored experiment",
+    "hashes": {
+      "fixtures/debugging/cart.py": "5ed8f9e2533b755d3b1c37504e2d52614248c45fed0da545a545ea8fefef771c",
+      "fixtures/debugging/test_cart.py": "a5da941cf6a86a05f0ab58c50cdcf75cd0f418149db2e8b30fc187a6b2154450",
+      "fixtures/debugging/PROMPT.txt": "72eac6fb76454d95df80b0fbcc882aa08048bfa187eacd0ea07b9e8bc704749d",
+      "fixtures/debugging/README.md": "3a14134c16bf1465895b1587ecaa9110567417564d29e9723ced18d0b8bf740d",
+      "fixtures/database-migrations/PROMPT.txt": "0636b726c89616e7a32d9ec8f4fe59a9af09d5d4d3d919639e1e6918af20fd35",
+      "fixtures/database-migrations/README.md": "987cda0838d27389a058be7419e733ed11cbee9ecd22cf7ad0799c2544643c40",
+      "fixtures/database-migrations/setup.py": "189244087dfb9ba221afb46cc318c456db7f6b8e64e52c4071babcc1623becb0",
+      "fixtures/database-migrations/migrations/001_initial.sql": "9ab572c9f1013819b75fd12db8ae3c92308f6a81cb161a6080ad5fa054eef446",
+      "harbor/setup.sh": "453cb7d3b64a055f7ebb172beca05cce042841bf9cf8ee68c0f48883ce9b6eb6",
+      "harbor/gateway.py": "25b8a58306b71045031da07de018c1338ea0d418f20d95cb77ae98b007f5d5c8",
+      "harbor/build_tasks.py": "2788a25345922081c9459ab5fe2fa0192e2650f5291432146dfc5afa5aa1e528",
+      "harbor/test_gateway.py": "20c71c82355ab5403832fafdac695f0cac6b26134a85bc4bb26438564d72ab00",
+      "harbor/Dockerfile": "e293e556c1c08d27f47fa025321846eae3cb5e171e706549917052aeb7bdb06d",
+      "harbor/discovery_probe.py": "40fa6fdd13caea18b9c53c74de0326ec43111805890f0127564bb20757333bd5",
+      "harbor/README.md": "273829f7ed597611b1273237f12373d3f31bda9f3478df1160689f4946cf2797",
+      "harbor/cost_report.py": "7c85c0d91d8d70614191161aa143e5b2c663b7603d219833305d46cb03dd6089",
+      "harbor/.dockerignore": "08bb7a70af4ae5a9c15226f499f2e76055ebd521550f87eb102a1316cdb9df38",
+      "harbor/launch.py": "d8e4acf2d8bf77c1a9cf78893f484b6f03b91bc97b67948050419348a018f368",
+      "harbor/verify.py": "05fd8f1d212b3858a32ceeffaa3ac57389a00ca196db20406f8c38d7096de14d",
+      "harbor/credential.py": "a18380f9dabfe709339721f0b4ccca8a05c7c4fa9e178f7b9176dd4e0ba59f91",
+      "harbor/network_canary.py": "1d7589ac1d90984a1c3311e4b308c0395610cf0836d52b80eb4d7a3d6ab43896",
+      "harbor/prepare.py": "c09041680097645dac3179ca0fff126d1f53e266d97c0e9de42966ffac4dc65f",
+      "harbor/requirements.lock": "1cf9ecdf33037bce6cd95017a8cbd2b1aec8ee717627cc9e2c486063c0f4faf8"
+    }
+  },
+  "runs": {
+    "control": {
+      "run": "debug-pair-1-control-20261101T150125",
+      "agent_info": {
+        "name": "codex",
+        "version": "0.166.0",
+        "model_info": {
+          "name": "gpt-6-luna",
+          "provider": "openai"
+        }
+      },
+      "task_checksum": "1a6e687c595c1ad71d9315ef09276bd0392b08b2de664246f8ba51c70f4e268e",
+      "timings": {
+        "environment_setup": {
+          "started_at": "2026-11-01T18:01:26.413537Z",
+          "finished_at": "2026-11-01T18:01:32.063442Z"
+        },
+        "agent_setup": {
+          "started_at": "2026-11-01T18:01:32.063588Z",
+          "finished_at": "2026-11-01T18:01:32.893170Z"
+        },
+        "agent_execution": {
+          "started_at": "2026-11-01T18:01:32.893615Z",
+          "finished_at": "2026-11-01T18:02:05.338304Z"
+        },
+        "verifier": {
+          "started_at": "2026-11-01T18:02:07.606942Z",
+          "finished_at": "2026-11-01T18:02:08.019071Z"
+        }
+      },
+      "task_file_hashes": {
+        "instruction.md": "72eac6fb76454d95df80b0fbcc882aa08048bfa187eacd0ea07b9e8bc704749d",
+        "task.toml": "3f90cbfb301a885c3ea8741435dae2130fd609c7584afaac98a552a58e3ad762",
+        "tests/check.py": "2aadf84863cdd8a7e60ef8c6b6cb844cbf9e622a2affa76d0ba174ce0cc78e26",
+        "tests/original_test_cart.py": "a5da941cf6a86a05f0ab58c50cdcf75cd0f418149db2e8b30fc187a6b2154450",
+        "tests/verify.py": "05fd8f1d212b3858a32ceeffaa3ac57389a00ca196db20406f8c38d7096de14d",
+        "tests/test.sh": "cd915729e5e489a2dbac4fd1813f732d68b1e7e3304cf80fa1650e6db6838903",
+        "solution/solve.sh": "2a1f55dc2da5ca2a7f5a5f5a9dece9430b21e9b323ecb9391ad784e45902679f",
+        "environment/Dockerfile": "e99c8d95a76318d633694071f870484154f2d603f9867353429f37afe1dc7d02",
+        "environment/project/cart.py": "5ed8f9e2533b755d3b1c37504e2d52614248c45fed0da545a545ea8fefef771c",
+        "environment/project/test_cart.py": "a5da941cf6a86a05f0ab58c50cdcf75cd0f418149db2e8b30fc187a6b2154450",
+        "environment/project/README.md": "3a14134c16bf1465895b1587ecaa9110567417564d29e9723ced18d0b8bf740d"
+      }
+    },
+    "skill": {
+      "run": "debug-pair-2-skill-20261101T150233",
+      "agent_info": {
+        "name": "codex",
+        "version": "0.166.0",
+        "model_info": {
+          "name": "gpt-6-luna",
+          "provider": "openai"
+        }
+      },
+      "task_checksum": "27908360e7c4f53bb11c57c4fd28bfed37b14bd77e7a7e575b9e44b47525159b",
+      "timings": {
+        "environment_setup": {
+          "started_at": "2026-11-01T18:02:34.939479Z",
+          "finished_at": "2026-11-01T18:02:41.788119Z"
+        },
+        "agent_setup": {
+          "started_at": "2026-11-01T18:02:41.788933Z",
+          "finished_at": "2026-11-01T18:02:42.265143Z"
+        },
+        "agent_execution": {
+          "started_at": "2026-11-01T18:02:42.266053Z",
+          "finished_at": "2026-11-01T18:03:18.480873Z"
+        },
+        "verifier": {
+          "started_at": "2026-11-01T18:03:20.586232Z",
+          "finished_at": "2026-11-01T18:03:21.000625Z"
+        }
+      },
+      "task_file_hashes": {
+        "instruction.md": "72eac6fb76454d95df80b0fbcc882aa08048bfa187eacd0ea07b9e8bc704749d",
+        "task.toml": "8ca2da7025b9f8f076788b9a8f2e7660665ab77c7fee9fe82a38e943cecc2233",
+        "tests/check.py": "2aadf84863cdd8a7e60ef8c6b6cb844cbf9e622a2affa76d0ba174ce0cc78e26",
+        "tests/original_test_cart.py": "a5da941cf6a86a05f0ab58c50cdcf75cd0f418149db2e8b30fc187a6b2154450",
+        "tests/verify.py": "05fd8f1d212b3858a32ceeffaa3ac57389a00ca196db20406f8c38d7096de14d",
+        "tests/test.sh": "cd915729e5e489a2dbac4fd1813f732d68b1e7e3304cf80fa1650e6db6838903",
+        "solution/solve.sh": "2a1f55dc2da5ca2a7f5a5f5a9dece9430b21e9b323ecb9391ad784e45902679f",
+        "environment/Dockerfile": "037a5843cdd068504058b7df03698b844c8c676c16c1fbc1ff5944f1f9f9b504",
+        "environment/project/cart.py": "5ed8f9e2533b755d3b1c37504e2d52614248c45fed0da545a545ea8fefef771c",
+        "environment/project/test_cart.py": "a5da941cf6a86a05f0ab58c50cdcf75cd0f418149db2e8b30fc187a6b2154450",
+        "environment/project/README.md": "3a14134c16bf1465895b1587ecaa9110567417564d29e9723ced18d0b8bf740d",
+        "environment/skills/debugging/LICENSE": "da683c570792e219474a0741d349146589e7c0aed61b006df8a1306d0e7c7903",
+        "environment/skills/debugging/SKILL.md": "345b7010072b54a4561fe1bb3d5f5ab5f281643b54a4ad6ae7794269116a2e1e",
+        "environment/skills/debugging/references/hard-cases.md": "cb195e02ed9671ddeaa64333f1dfc9b54980e1fb96ef546e4d148850f31c0828",
+        "environment/skills/debugging/references/techniques.md": "5845e7dc3abea0071f7a41bfbb0c4cf094ea0124f579518dc237d10102d35c9c"
+      }
+    }
+  }
+}

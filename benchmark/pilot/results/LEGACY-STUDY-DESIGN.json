@@ -1,0 +1,52 @@
+{
+  "seed": 20261104,
+  "orders": [
+    [
+      "skill",
+      "control"
+    ],
+    [
+      "control",
+      "skill"
+    ]
+  ],
+  "task_hashes": {
+    "legacy-control/instruction.md": "f7993728b4ff449ff158ef9775b84e3394edcbfecc85e4eecb338d62b067ab19",
+    "legacy-control/task.toml": "5bed414b6284ee5063cb45ed68813bd558dfdcb4604c07f6f47b75c8a5a7b51a",
+    "legacy-control/tests/check.py": "263b6c9ff1185bcc30eb7088ba5ee3b674c3d219ce0212c61126cecc0178432b",
+    "legacy-control/tests/verify.py": "6e5920f1a51819790f571db9264a8479bfb8be231cfb446ff21603b1df6e6ddf",
+    "legacy-control/tests/test.sh": "6598977808a84537a195c6cdca5f51bfa0ae9b235305235a17a173e06fe39531",
+    "legacy-control/solution/solve.sh": "61798003c63cfc5187158d98e5bfc141323a2491fb6cad8bdd66292f62431f34",
+    "legacy-control/environment/Dockerfile": "e99c8d95a76318d633694071f870484154f2d603f9867353429f37afe1dc7d02",
+    "legacy-control/environment/project/README.md": "5b2d1454ba634950922ba7a8d99439f2b34bfb1e85de6d9fbd85a0648547eaa8",
+    "legacy-control/environment/project/setup.py": "c130409ef1870c76930cb9b52fe5572a002dec737b6ca4bfb9496acf0b805e45",
+    "legacy-control/environment/project/migrations/001_initial.sql": "ea0fa8076a7e5badb610bebf5f5eb95017c5951cf8b969e26793d6c2935cfcd0",
+    "legacy-skill/instruction.md": "f7993728b4ff449ff158ef9775b84e3394edcbfecc85e4eecb338d62b067ab19",
+    "legacy-skill/task.toml": "180015ebfda711f1061252636e43bef1f0a9f0b41bd225b6453663aa14718bc5",
+    "legacy-skill/tests/check.py": "263b6c9ff1185bcc30eb7088ba5ee3b674c3d219ce0212c61126cecc0178432b",
+    "legacy-skill/tests/verify.py": "6e5920f1a51819790f571db9264a8479bfb8be231cfb446ff21603b1df6e6ddf",
+    "legacy-skill/tests/test.sh": "6598977808a84537a195c6cdca5f51bfa0ae9b235305235a17a173e06fe39531",
+    "legacy-skill/solution/solve.sh": "61798003c63cfc5187158d98e5bfc141323a2491fb6cad8bdd66292f62431f34",
+    "legacy-skill/environment/Dockerfile": "037a5843cdd068504058b7df03698b844c8c676c16c1fbc1ff5944f1f9f9b504",
+    "legacy-skill/environment/project/README.md": "5b2d1454ba634950922ba7a8d99439f2b34bfb1e85de6d9fbd85a0648547eaa8",
+    "legacy-skill/environment/project/setup.py": "c130409ef1870c76930cb9b52fe5572a002dec737b6ca4bfb9496acf0b805e45",
+    "legacy-skill/environment/skills/database-migrations/LICENSE": "da683c570792e219474a0741d349146589e7c0aed61b006df8a1306d0e7c7903",
+    "legacy-skill/environment/skills/database-migrations/SKILL.md": "055960e559cf986e21cc2e64eb9e579c4ecec0d55eb490a05adebef7cac2a696",
+    "legacy-skill/environment/skills/database-migrations/references/postgres.md": "6a3af40d2d03d77335bf33c4e8844a31e3cbde02ce69c74e6889ead872addf2e",
+    "legacy-skill/environment/skills/database-migrations/references/mysql-sqlite.md": "e30610d2674b7739790b24e9d761a5f51c2ffd0fe0dd3ffc3c0dd24fdf2d8e6a",
+    "legacy-skill/environment/skills/database-migrations/references/tools.md": "be4056d0e06985390eab440b0a860125cd0cbcbc1c8d071019ab67692a1590cd",
+    "legacy-skill/environment/project/migrations/001_initial.sql": "ea0fa8076a7e5badb610bebf5f5eb95017c5951cf8b969e26793d6c2935cfcd0"
+  },
+  "config_hashes": {
+    "migration-study-1-control": "5609bebb883f7cdaaac8a5f1da79f688fe40ce098fa06913daf8c7e5c30bfc5d",
+    "migration-study-1-skill": "ffa6c540d6d275a970dcad835fc6aee4b7f25586db964c43f2809d31a1fe3088",
+    "migration-study-2-control": "b5c708672181d30cd29ef26f5039c91c85adc8ae0987675d2fde3b7c3e4cf346",
+    "migration-study-2-skill": "50f814c74c63ed100702a823fc696129a728a4e53d55d12a7caee93040d869b6"
+  },
+  "boundary_hashes": {
+    "gateway.py": "6f267c378709a33cf392ca4e0ecab6b6b9c101ad60e8bf4c57c71b936ec8d4d5",
+    "launch.py": "7a7de42fd2b103c139576f5bcffb27fb5660ad9ad3d8fd386a12074d7768658c",
+    "network_canary.py": "1d7589ac1d90984a1c3311e4b308c0395610cf0836d52b80eb4d7a3d6ab43896"
+  },
+  "canary_passed": true
+}

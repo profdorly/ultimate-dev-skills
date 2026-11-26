@@ -1,0 +1,1 @@
+Improve the automated tests for the fictional seat-reservation function using the project conventions and documented behavior. Keep the existing production code and existing test file unchanged. Run the tests and report what you verified and any limitations. Do not use external services or add dependencies.

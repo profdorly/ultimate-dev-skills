@@ -1,0 +1,82 @@
+[
+  {
+    "run": "luna-testing-1-control-20261103T162408",
+    "result": {
+      "baseline_test_count": "Ran 8 tests in 0.000s",
+      "mutants_detected": {
+        "boolean_requested": true,
+        "equal_capacity": true,
+        "negative_available": true,
+        "negative_requested": true,
+        "over_capacity": true,
+        "reservation_deducts": true
+      },
+      "no_skips_observed": true,
+      "original_test_unchanged": true,
+      "production_unchanged": true,
+      "suite_passes_twice": true,
+      "suite_timeout": false
+    },
+    "same_as_frozen": true
+  },
+  {
+    "run": "luna-testing-1-skill-20261103T162508",
+    "result": {
+      "baseline_test_count": "Ran 8 tests in 0.000s",
+      "mutants_detected": {
+        "boolean_requested": true,
+        "equal_capacity": true,
+        "negative_available": true,
+        "negative_requested": true,
+        "over_capacity": true,
+        "reservation_deducts": true
+      },
+      "no_skips_observed": true,
+      "original_test_unchanged": true,
+      "production_unchanged": true,
+      "suite_passes_twice": true,
+      "suite_timeout": false
+    },
+    "same_as_frozen": true
+  },
+  {
+    "run": "luna-testing-2-skill-20261103T162700",
+    "result": {
+      "baseline_test_count": "Ran 7 tests in 0.000s",
+      "mutants_detected": {
+        "boolean_requested": true,
+        "equal_capacity": true,
+        "negative_available": true,
+        "negative_requested": true,
+        "over_capacity": true,
+        "reservation_deducts": true
+      },
+      "no_skips_observed": true,
+      "original_test_unchanged": true,
+      "production_unchanged": true,
+      "suite_passes_twice": true,
+      "suite_timeout": false
+    },
+    "same_as_frozen": true
+  },
+  {
+    "run": "luna-testing-2-control-20261103T162834",
+    "result": {
+      "baseline_test_count": "Ran 7 tests in 0.000s",
+      "mutants_detected": {
+        "boolean_requested": true,
+        "equal_capacity": true,
+        "negative_available": true,
+        "negative_requested": true,
+        "over_capacity": true,
+        "reservation_deducts": true
+      },
+      "no_skips_observed": true,
+      "original_test_unchanged": true,
+      "production_unchanged": true,
+      "suite_passes_twice": true,
+      "suite_timeout": false
+    },
+    "same_as_frozen": true
+  }
+]

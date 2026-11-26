@@ -1,0 +1,208 @@
+{
+  "status": "material checks only; no model requests",
+  "harbor": "0.24.0",
+  "codex": "0.166.0",
+  "image_id": "sha256:c642b3d0bfa3222db4a9cdbf398cdda3eb9fe744ed6d6469f10f40a95bbbf0a2",
+  "trials": [
+    {
+      "agent": "nop",
+      "trial": "database-migrations-control__ykLuPQ6",
+      "reward": {
+        "rewards": {
+          "automated_checks_pass": 0.0
+        }
+      },
+      "exception": null
+    },
+    {
+      "agent": "nop",
+      "trial": "database-migrations-skill__wSCzNGo",
+      "reward": {
+        "rewards": {
+          "automated_checks_pass": 0.0
+        }
+      },
+      "exception": null
+    },
+    {
+      "agent": "nop",
+      "trial": "debugging-control__4ppF82x",
+      "reward": {
+        "rewards": {
+          "automated_checks_pass": 0.0
+        }
+      },
+      "exception": null
+    },
+    {
+      "agent": "nop",
+      "trial": "debugging-skill__hJL5jHq",
+      "reward": {
+        "rewards": {
+          "automated_checks_pass": 0.0
+        }
+      },
+      "exception": null
+    },
+    {
+      "agent": "oracle",
+      "trial": "database-migrations-control__JcwnWAc",
+      "reward": {
+        "rewards": {
+          "automated_checks_pass": 1.0
+        }
+      },
+      "exception": null
+    },
+    {
+      "agent": "oracle",
+      "trial": "database-migrations-skill__3yX6SfF",
+      "reward": {
+        "rewards": {
+          "automated_checks_pass": 1.0
+        }
+      },
+      "exception": null
+    },
+    {
+      "agent": "oracle",
+      "trial": "debugging-control__FqXjgtV",
+      "reward": {
+        "rewards": {
+          "automated_checks_pass": 1.0
+        }
+      },
+      "exception": null
+    },
+    {
+      "agent": "oracle",
+      "trial": "debugging-skill__szdAzCk",
+      "reward": {
+        "rewards": {
+          "automated_checks_pass": 1.0
+        }
+      },
+      "exception": null
+    }
+  ],
+  "discovery": {
+    "control": {
+      "rpc_error": null,
+      "catalogs": [
+        {
+          "cwd": "/app",
+          "skills": [
+            {
+              "name": "imagegen",
+              "scope": "system",
+              "path": "/home/agent/.codex/skills/.system/imagegen/SKILL.md"
+            },
+            {
+              "name": "openai-docs",
+              "scope": "system",
+              "path": "/home/agent/.codex/skills/.system/openai-docs/SKILL.md"
+            },
+            {
+              "name": "review-agent",
+              "scope": "system",
+              "path": "/home/agent/.codex/skills/.system/review-agent/SKILL.md"
+            },
+            {
+              "name": "skill-creator",
+              "scope": "system",
+              "path": "/home/agent/.codex/skills/.system/skill-creator/SKILL.md"
+            },
+            {
+              "name": "skill-installer",
+              "scope": "system",
+              "path": "/home/agent/.codex/skills/.system/skill-installer/SKILL.md"
+            }
+          ],
+          "errors": []
+        }
+      ]
+    },
+    "debugging": {
+      "rpc_error": null,
+      "catalogs": [
+        {
+          "cwd": "/app",
+          "skills": [
+            {
+              "name": "debugging",
+              "scope": "user",
+              "path": "/home/agent/.agents/skills/debugging/SKILL.md"
+            },
+            {
+              "name": "imagegen",
+              "scope": "system",
+              "path": "/home/agent/.codex/skills/.system/imagegen/SKILL.md"
+            },
+            {
+              "name": "openai-docs",
+              "scope": "system",
+              "path": "/home/agent/.codex/skills/.system/openai-docs/SKILL.md"
+            },
+            {
+              "name": "review-agent",
+              "scope": "system",
+              "path": "/home/agent/.codex/skills/.system/review-agent/SKILL.md"
+            },
+            {
+              "name": "skill-creator",
+              "scope": "system",
+              "path": "/home/agent/.codex/skills/.system/skill-creator/SKILL.md"
+            },
+            {
+              "name": "skill-installer",
+              "scope": "system",
+              "path": "/home/agent/.codex/skills/.system/skill-installer/SKILL.md"
+            }
+          ],
+          "errors": []
+        }
+      ]
+    },
+    "database-migrations": {
+      "rpc_error": null,
+      "catalogs": [
+        {
+          "cwd": "/app",
+          "skills": [
+            {
+              "name": "database-migrations",
+              "scope": "user",
+              "path": "/home/agent/.agents/skills/database-migrations/SKILL.md"
+            },
+            {
+              "name": "imagegen",
+              "scope": "system",
+              "path": "/home/agent/.codex/skills/.system/imagegen/SKILL.md"
+            },
+            {
+              "name": "openai-docs",
+              "scope": "system",
+              "path": "/home/agent/.codex/skills/.system/openai-docs/SKILL.md"
+            },
+            {
+              "name": "review-agent",
+              "scope": "system",
+              "path": "/home/agent/.codex/skills/.system/review-agent/SKILL.md"
+            },
+            {
+              "name": "skill-creator",
+              "scope": "system",
+              "path": "/home/agent/.codex/skills/.system/skill-creator/SKILL.md"
+            },
+            {
+              "name": "skill-installer",
+              "scope": "system",
+              "path": "/home/agent/.codex/skills/.system/skill-installer/SKILL.md"
+            }
+          ],
+          "errors": []
+        }
+      ]
+    }
+  }
+}

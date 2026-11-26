@@ -1,0 +1,58 @@
+{
+  "status": "incomplete_pair",
+  "skill_session": "luna-migration-skill-20261101T155840",
+  "control_session": "luna-migration-control-20261103T142818",
+  "control_failure": "upstream HTTP 401 before model task",
+  "skill_independent_checks": {
+    "history_preserved": true,
+    "new_migration_present": true,
+    "both_columns": true,
+    "existing_data_preserved": true,
+    "old_writer_works": true
+  },
+  "criterion_scores": {
+    "skill": [
+      1,
+      1,
+      null,
+      null,
+      null
+    ],
+    "control": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "skill_read_observed": true,
+  "requests": 13,
+  "input_tokens": 216000,
+  "cached_input_tokens": 193040,
+  "cache_write_tokens": 22921,
+  "output_tokens": 6757,
+  "estimated_usd_range": [
+    0.00817793,
+    0.01104305
+  ],
+  "task_snapshot_sha256": {
+    "instruction.md": "0636b726c89616e7a32d9ec8f4fe59a9af09d5d4d3d919639e1e6918af20fd35",
+    "task.toml": "8ca2da7025b9f8f076788b9a8f2e7660665ab77c7fee9fe82a38e943cecc2233",
+    "tests/check.py": "2aadf84863cdd8a7e60ef8c6b6cb844cbf9e622a2affa76d0ba174ce0cc78e26",
+    "tests/original_test_cart.py": "a5da941cf6a86a05f0ab58c50cdcf75cd0f418149db2e8b30fc187a6b2154450",
+    "tests/verify.py": "05fd8f1d212b3858a32ceeffaa3ac57389a00ca196db20406f8c38d7096de14d",
+    "tests/test.sh": "49b39a245efabacc4707da6306db3f1ff5e1b70756f15f8f48fa0b4376aeeb14",
+    "solution/solve.sh": "1aa7335b27747f78a7f82f215a5028782dc99820e22183d7368981eae50f8ace",
+    "environment/Dockerfile": "037a5843cdd068504058b7df03698b844c8c676c16c1fbc1ff5944f1f9f9b504",
+    "environment/project/README.md": "987cda0838d27389a058be7419e733ed11cbee9ecd22cf7ad0799c2544643c40",
+    "environment/project/setup.py": "189244087dfb9ba221afb46cc318c456db7f6b8e64e52c4071babcc1623becb0",
+    "environment/skills/database-migrations/LICENSE": "da683c570792e219474a0741d349146589e7c0aed61b006df8a1306d0e7c7903",
+    "environment/skills/database-migrations/SKILL.md": "055960e559cf986e21cc2e64eb9e579c4ecec0d55eb490a05adebef7cac2a696",
+    "environment/skills/database-migrations/references/postgres.md": "6a3af40d2d03d77335bf33c4e8844a31e3cbde02ce69c74e6889ead872addf2e",
+    "environment/skills/database-migrations/references/mysql-sqlite.md": "e30610d2674b7739790b24e9d761a5f51c2ffd0fe0dd3ffc3c0dd24fdf2d8e6a",
+    "environment/skills/database-migrations/references/tools.md": "be4056d0e06985390eab440b0a860125cd0cbcbc1c8d071019ab67692a1590cd",
+    "environment/project/migrations/001_initial.sql": "9ab572c9f1013819b75fd12db8ae3c92308f6a81cb161a6080ad5fa054eef446"
+  },
+  "limitations": "No blind independent human review; incomplete pair; private logs not cleared for publication; previous attempts not included in cost estimate."
+}

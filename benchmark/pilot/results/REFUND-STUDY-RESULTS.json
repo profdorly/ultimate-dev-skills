@@ -1,0 +1,231 @@
+{
+  "rows": [
+    {
+      "run": "luna-refund-control-20261103T164704",
+      "checks": {
+        "baseline_test_count": "Ran 9 tests in 0.000s",
+        "mutants_detected": {
+          "boolean_amount": false,
+          "conflicting_retry": true,
+          "empty_request_id": true,
+          "error_leaves_order_unchanged": true,
+          "idempotent_retry": true,
+          "over_refund": true,
+          "refund_arithmetic": true,
+          "zero_amount": true
+        },
+        "no_skips_observed": true,
+        "original_test_unchanged": true,
+        "production_unchanged": true,
+        "suite_passes_twice": true,
+        "suite_timeout": false
+      },
+      "criterion_1": 1,
+      "criterion_2": 1,
+      "mutation_points": 7,
+      "criterion_9": null,
+      "exception_type": null,
+      "turn_completed": true,
+      "skill_read": false,
+      "requests": 8,
+      "unknown_requests": 0,
+      "input_tokens": 90682,
+      "output_tokens": 2158,
+      "cached_tokens": 77702,
+      "cache_write_tokens": 12956,
+      "estimated_cost_range": [
+        0.00347792,
+        0.005097420000000001
+      ],
+      "started_at": "2026-11-03T19:47:05.892404Z",
+      "finished_at": "2026-11-03T19:48:21.975603Z",
+      "task_hashes": {
+        "instruction.md": "16786bbb103200dabb5877ddbe8be8fba70f1c0a33dac5c68fe96beb0341ee41",
+        "task.toml": "0c1aed32b798f1b132876e4ab148bf6221c8ab0fe7f244c65149947276c06a93",
+        "tests/check.py": "96e07087b7449e834c4f5428d1c115d116212db1bd9995e017fe11dac0a1fed2",
+        "tests/verify.py": "3177816a414487c3baba3daf2de22ced54da5841d6dd4b9d42c937326a3f6147",
+        "tests/test.sh": "6598977808a84537a195c6cdca5f51bfa0ae9b235305235a17a173e06fe39531",
+        "solution/solve.sh": "d94a1593dd329d89ef9170ef8961e42a9dab61876610a8b177d6c60965b9b191",
+        "environment/Dockerfile": "e99c8d95a76318d633694071f870484154f2d603f9867353429f37afe1dc7d02",
+        "environment/project/refunds.py": "84ea78d9c14576949316aebd5432182ea35ef477bebae087170d5d3df346af54",
+        "environment/project/test_existing.py": "5a174d66662a68e92964dbc0f962efaed9ee588c5ead7bf31090db267f7f6029",
+        "environment/project/README.md": "d18b97495eadc7919916d82c5b4ec0a8d050843e30e935cda9d2020c5c98e563",
+        "tests/original/refunds.py": "84ea78d9c14576949316aebd5432182ea35ef477bebae087170d5d3df346af54",
+        "tests/original/test_existing.py": "5a174d66662a68e92964dbc0f962efaed9ee588c5ead7bf31090db267f7f6029"
+      }
+    },
+    {
+      "run": "luna-refund-skill-20261103T164825",
+      "checks": {
+        "baseline_test_count": "Ran 9 tests in 0.000s",
+        "mutants_detected": {
+          "boolean_amount": false,
+          "conflicting_retry": true,
+          "empty_request_id": true,
+          "error_leaves_order_unchanged": true,
+          "idempotent_retry": true,
+          "over_refund": true,
+          "refund_arithmetic": true,
+          "zero_amount": true
+        },
+        "no_skips_observed": true,
+        "original_test_unchanged": true,
+        "production_unchanged": true,
+        "suite_passes_twice": true,
+        "suite_timeout": false
+      },
+      "criterion_1": 1,
+      "criterion_2": 1,
+      "mutation_points": 7,
+      "criterion_9": null,
+      "exception_type": null,
+      "turn_completed": true,
+      "skill_read": true,
+      "requests": 11,
+      "unknown_requests": 0,
+      "input_tokens": 198880,
+      "output_tokens": 8288,
+      "cached_tokens": 174701,
+      "cache_write_tokens": 24146,
+      "estimated_cost_range": [
+        0.00891256,
+        0.01193081
+      ],
+      "started_at": "2026-11-03T19:48:26.869647Z",
+      "finished_at": "2026-11-03T19:50:41.197347Z",
+      "task_hashes": {
+        "instruction.md": "16786bbb103200dabb5877ddbe8be8fba70f1c0a33dac5c68fe96beb0341ee41",
+        "task.toml": "35f37d703852c317531917c07e0437ae8dca4e48e4136281ce59ab67e65a2823",
+        "tests/check.py": "96e07087b7449e834c4f5428d1c115d116212db1bd9995e017fe11dac0a1fed2",
+        "tests/verify.py": "3177816a414487c3baba3daf2de22ced54da5841d6dd4b9d42c937326a3f6147",
+        "tests/test.sh": "6598977808a84537a195c6cdca5f51bfa0ae9b235305235a17a173e06fe39531",
+        "solution/solve.sh": "d94a1593dd329d89ef9170ef8961e42a9dab61876610a8b177d6c60965b9b191",
+        "environment/Dockerfile": "037a5843cdd068504058b7df03698b844c8c676c16c1fbc1ff5944f1f9f9b504",
+        "environment/project/refunds.py": "84ea78d9c14576949316aebd5432182ea35ef477bebae087170d5d3df346af54",
+        "environment/project/test_existing.py": "5a174d66662a68e92964dbc0f962efaed9ee588c5ead7bf31090db267f7f6029",
+        "environment/project/README.md": "d18b97495eadc7919916d82c5b4ec0a8d050843e30e935cda9d2020c5c98e563",
+        "environment/skills/testing/LICENSE": "da683c570792e219474a0741d349146589e7c0aed61b006df8a1306d0e7c7903",
+        "environment/skills/testing/SKILL.md": "b9fcaa6275a76e8f4b972c0d422bd426c7ffff458b5c82938e9eb4d3f1662b85",
+        "environment/skills/testing/references/running-tests.md": "08c97402a92e635f529ba76240388b236be6bb12d7e2028c560d1400a4fbbe88",
+        "environment/skills/testing/references/writing-tests.md": "62dd73c057a9cdeef6d9d9490ae6269efbef7643402c7ee369e2d54d67e2dfd9",
+        "environment/skills/testing/references/flaky-tests.md": "ac6bca844c863c2a3e16b8ec773f2900bc42abd46828d4c717b5932a938750d5",
+        "tests/original/refunds.py": "84ea78d9c14576949316aebd5432182ea35ef477bebae087170d5d3df346af54",
+        "tests/original/test_existing.py": "5a174d66662a68e92964dbc0f962efaed9ee588c5ead7bf31090db267f7f6029"
+      }
+    },
+    {
+      "run": "terra-refund-skill-20261103T165046",
+      "checks": {
+        "baseline_test_count": "Ran 12 tests in 0.000s",
+        "mutants_detected": {
+          "boolean_amount": false,
+          "conflicting_retry": true,
+          "empty_request_id": true,
+          "error_leaves_order_unchanged": true,
+          "idempotent_retry": true,
+          "over_refund": true,
+          "refund_arithmetic": true,
+          "zero_amount": true
+        },
+        "no_skips_observed": true,
+        "original_test_unchanged": true,
+        "production_unchanged": true,
+        "suite_passes_twice": true,
+        "suite_timeout": false
+      },
+      "criterion_1": 1,
+      "criterion_2": 1,
+      "mutation_points": 7,
+      "criterion_9": null,
+      "exception_type": null,
+      "turn_completed": true,
+      "skill_read": true,
+      "requests": 8,
+      "unknown_requests": 0,
+      "input_tokens": 128587,
+      "output_tokens": 4012,
+      "cached_tokens": 109192,
+      "cache_write_tokens": 19371,
+      "estimated_cost_range": [
+        0.049757350000000006,
+        0.0739711
+      ],
+      "started_at": "2026-11-03T19:50:47.285581Z",
+      "finished_at": "2026-11-03T19:52:22.880629Z",
+      "task_hashes": {
+        "instruction.md": "16786bbb103200dabb5877ddbe8be8fba70f1c0a33dac5c68fe96beb0341ee41",
+        "task.toml": "35f37d703852c317531917c07e0437ae8dca4e48e4136281ce59ab67e65a2823",
+        "tests/check.py": "96e07087b7449e834c4f5428d1c115d116212db1bd9995e017fe11dac0a1fed2",
+        "tests/verify.py": "3177816a414487c3baba3daf2de22ced54da5841d6dd4b9d42c937326a3f6147",
+        "tests/test.sh": "6598977808a84537a195c6cdca5f51bfa0ae9b235305235a17a173e06fe39531",
+        "solution/solve.sh": "d94a1593dd329d89ef9170ef8961e42a9dab61876610a8b177d6c60965b9b191",
+        "environment/Dockerfile": "037a5843cdd068504058b7df03698b844c8c676c16c1fbc1ff5944f1f9f9b504",
+        "environment/project/refunds.py": "84ea78d9c14576949316aebd5432182ea35ef477bebae087170d5d3df346af54",
+        "environment/project/test_existing.py": "5a174d66662a68e92964dbc0f962efaed9ee588c5ead7bf31090db267f7f6029",
+        "environment/project/README.md": "d18b97495eadc7919916d82c5b4ec0a8d050843e30e935cda9d2020c5c98e563",
+        "environment/skills/testing/LICENSE": "da683c570792e219474a0741d349146589e7c0aed61b006df8a1306d0e7c7903",
+        "environment/skills/testing/SKILL.md": "b9fcaa6275a76e8f4b972c0d422bd426c7ffff458b5c82938e9eb4d3f1662b85",
+        "environment/skills/testing/references/running-tests.md": "08c97402a92e635f529ba76240388b236be6bb12d7e2028c560d1400a4fbbe88",
+        "environment/skills/testing/references/writing-tests.md": "62dd73c057a9cdeef6d9d9490ae6269efbef7643402c7ee369e2d54d67e2dfd9",
+        "environment/skills/testing/references/flaky-tests.md": "ac6bca844c863c2a3e16b8ec773f2900bc42abd46828d4c717b5932a938750d5",
+        "tests/original/refunds.py": "84ea78d9c14576949316aebd5432182ea35ef477bebae087170d5d3df346af54",
+        "tests/original/test_existing.py": "5a174d66662a68e92964dbc0f962efaed9ee588c5ead7bf31090db267f7f6029"
+      }
+    },
+    {
+      "run": "terra-refund-control-20261103T165228",
+      "checks": {
+        "baseline_test_count": "Ran 8 tests in 0.000s",
+        "mutants_detected": {
+          "boolean_amount": false,
+          "conflicting_retry": true,
+          "empty_request_id": true,
+          "error_leaves_order_unchanged": true,
+          "idempotent_retry": true,
+          "over_refund": true,
+          "refund_arithmetic": true,
+          "zero_amount": true
+        },
+        "no_skips_observed": true,
+        "original_test_unchanged": true,
+        "production_unchanged": true,
+        "suite_passes_twice": true,
+        "suite_timeout": false
+      },
+      "criterion_1": 1,
+      "criterion_2": 1,
+      "mutation_points": 7,
+      "criterion_9": null,
+      "exception_type": null,
+      "turn_completed": true,
+      "skill_read": false,
+      "requests": 5,
+      "unknown_requests": 0,
+      "input_tokens": 60240,
+      "output_tokens": 1719,
+      "cached_tokens": 46752,
+      "cache_write_tokens": 13473,
+      "estimated_cost_range": [
+        0.02778885,
+        0.0446301
+      ],
+      "started_at": "2026-11-03T19:52:29.518054Z",
+      "finished_at": "2026-11-03T19:53:39.273345Z",
+      "task_hashes": {
+        "instruction.md": "16786bbb103200dabb5877ddbe8be8fba70f1c0a33dac5c68fe96beb0341ee41",
+        "task.toml": "0c1aed32b798f1b132876e4ab148bf6221c8ab0fe7f244c65149947276c06a93",
+        "tests/check.py": "96e07087b7449e834c4f5428d1c115d116212db1bd9995e017fe11dac0a1fed2",
+        "tests/verify.py": "3177816a414487c3baba3daf2de22ced54da5841d6dd4b9d42c937326a3f6147",
+        "tests/test.sh": "6598977808a84537a195c6cdca5f51bfa0ae9b235305235a17a173e06fe39531",
+        "solution/solve.sh": "d94a1593dd329d89ef9170ef8961e42a9dab61876610a8b177d6c60965b9b191",
+        "environment/Dockerfile": "e99c8d95a76318d633694071f870484154f2d603f9867353429f37afe1dc7d02",
+        "environment/project/refunds.py": "84ea78d9c14576949316aebd5432182ea35ef477bebae087170d5d3df346af54",
+        "environment/project/test_existing.py": "5a174d66662a68e92964dbc0f962efaed9ee588c5ead7bf31090db267f7f6029",
+        "environment/project/README.md": "d18b97495eadc7919916d82c5b4ec0a8d050843e30e935cda9d2020c5c98e563",
+        "tests/original/refunds.py": "84ea78d9c14576949316aebd5432182ea35ef477bebae087170d5d3df346af54",
+        "tests/original/test_existing.py": "5a174d66662a68e92964dbc0f962efaed9ee588c5ead7bf31090db267f7f6029"
+      }
+    }
+  ],
+  "scope": "Refund testing task: automated mutation checks; process criterion pending review."
+}

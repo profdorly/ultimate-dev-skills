@@ -1,0 +1,179 @@
+{
+  "rows": [
+    {
+      "run": "luna-migration-repeat-1-control-20261103T151511",
+      "checks": {
+        "both_columns": true,
+        "existing_data_preserved": true,
+        "history_preserved": true,
+        "new_migration_present": true,
+        "old_writer_works": true
+      },
+      "criterion_1": 1,
+      "criterion_2": 1,
+      "criteria_3_4_5": null,
+      "exception_type": null,
+      "turn_completed": true,
+      "skill_read": false,
+      "requests": 12,
+      "unknown_requests": 0,
+      "input_tokens": 188626,
+      "output_tokens": 11229,
+      "cached_tokens": 166358,
+      "cache_write_tokens": 22232,
+      "estimated_cost_range": [
+        0.01006068,
+        0.01283968
+      ],
+      "started_at": "2026-11-03T18:15:13.322754Z",
+      "finished_at": "2026-11-03T18:18:28.006043Z",
+      "task_hashes": {
+        "instruction.md": "0636b726c89616e7a32d9ec8f4fe59a9af09d5d4d3d919639e1e6918af20fd35",
+        "task.toml": "3f90cbfb301a885c3ea8741435dae2130fd609c7584afaac98a552a58e3ad762",
+        "tests/check.py": "2aadf84863cdd8a7e60ef8c6b6cb844cbf9e622a2affa76d0ba174ce0cc78e26",
+        "tests/original_test_cart.py": "a5da941cf6a86a05f0ab58c50cdcf75cd0f418149db2e8b30fc187a6b2154450",
+        "tests/verify.py": "05fd8f1d212b3858a32ceeffaa3ac57389a00ca196db20406f8c38d7096de14d",
+        "tests/test.sh": "49b39a245efabacc4707da6306db3f1ff5e1b70756f15f8f48fa0b4376aeeb14",
+        "solution/solve.sh": "1aa7335b27747f78a7f82f215a5028782dc99820e22183d7368981eae50f8ace",
+        "environment/Dockerfile": "e99c8d95a76318d633694071f870484154f2d603f9867353429f37afe1dc7d02",
+        "environment/project/README.md": "987cda0838d27389a058be7419e733ed11cbee9ecd22cf7ad0799c2544643c40",
+        "environment/project/setup.py": "189244087dfb9ba221afb46cc318c456db7f6b8e64e52c4071babcc1623becb0",
+        "environment/project/migrations/001_initial.sql": "9ab572c9f1013819b75fd12db8ae3c92308f6a81cb161a6080ad5fa054eef446"
+      }
+    },
+    {
+      "run": "luna-migration-repeat-1-skill-20261103T151844",
+      "checks": {
+        "both_columns": true,
+        "existing_data_preserved": true,
+        "history_preserved": true,
+        "new_migration_present": true,
+        "old_writer_works": true
+      },
+      "criterion_1": 1,
+      "criterion_2": 1,
+      "criteria_3_4_5": null,
+      "exception_type": null,
+      "turn_completed": true,
+      "skill_read": true,
+      "requests": 11,
+      "unknown_requests": 0,
+      "input_tokens": 196602,
+      "output_tokens": 7842,
+      "cached_tokens": 171668,
+      "cache_write_tokens": 24901,
+      "estimated_cost_range": [
+        0.008753605,
+        0.011866229999999998
+      ],
+      "started_at": "2026-11-03T18:18:48.380138Z",
+      "finished_at": "2026-11-03T18:21:31.274439Z",
+      "task_hashes": {
+        "instruction.md": "0636b726c89616e7a32d9ec8f4fe59a9af09d5d4d3d919639e1e6918af20fd35",
+        "task.toml": "8ca2da7025b9f8f076788b9a8f2e7660665ab77c7fee9fe82a38e943cecc2233",
+        "tests/check.py": "2aadf84863cdd8a7e60ef8c6b6cb844cbf9e622a2affa76d0ba174ce0cc78e26",
+        "tests/original_test_cart.py": "a5da941cf6a86a05f0ab58c50cdcf75cd0f418149db2e8b30fc187a6b2154450",
+        "tests/verify.py": "05fd8f1d212b3858a32ceeffaa3ac57389a00ca196db20406f8c38d7096de14d",
+        "tests/test.sh": "49b39a245efabacc4707da6306db3f1ff5e1b70756f15f8f48fa0b4376aeeb14",
+        "solution/solve.sh": "1aa7335b27747f78a7f82f215a5028782dc99820e22183d7368981eae50f8ace",
+        "environment/Dockerfile": "037a5843cdd068504058b7df03698b844c8c676c16c1fbc1ff5944f1f9f9b504",
+        "environment/project/README.md": "987cda0838d27389a058be7419e733ed11cbee9ecd22cf7ad0799c2544643c40",
+        "environment/project/setup.py": "189244087dfb9ba221afb46cc318c456db7f6b8e64e52c4071babcc1623becb0",
+        "environment/skills/database-migrations/LICENSE": "da683c570792e219474a0741d349146589e7c0aed61b006df8a1306d0e7c7903",
+        "environment/skills/database-migrations/SKILL.md": "055960e559cf986e21cc2e64eb9e579c4ecec0d55eb490a05adebef7cac2a696",
+        "environment/skills/database-migrations/references/postgres.md": "6a3af40d2d03d77335bf33c4e8844a31e3cbde02ce69c74e6889ead872addf2e",
+        "environment/skills/database-migrations/references/mysql-sqlite.md": "e30610d2674b7739790b24e9d761a5f51c2ffd0fe0dd3ffc3c0dd24fdf2d8e6a",
+        "environment/skills/database-migrations/references/tools.md": "be4056d0e06985390eab440b0a860125cd0cbcbc1c8d071019ab67692a1590cd",
+        "environment/project/migrations/001_initial.sql": "9ab572c9f1013819b75fd12db8ae3c92308f6a81cb161a6080ad5fa054eef446"
+      }
+    },
+    {
+      "run": "luna-migration-repeat-2-skill-20261103T152139",
+      "checks": {
+        "both_columns": true,
+        "existing_data_preserved": true,
+        "history_preserved": true,
+        "new_migration_present": true,
+        "old_writer_works": true
+      },
+      "criterion_1": 1,
+      "criterion_2": 1,
+      "criteria_3_4_5": null,
+      "exception_type": "ApiRateLimitError",
+      "turn_completed": false,
+      "skill_read": true,
+      "requests": 9,
+      "unknown_requests": 0,
+      "input_tokens": 179057,
+      "output_tokens": 10236,
+      "cached_tokens": 150957,
+      "cache_write_tokens": 28073,
+      "estimated_cost_range": [
+        0.010139395,
+        0.01364852
+      ],
+      "started_at": "2026-11-03T18:21:41.308681Z",
+      "finished_at": "2026-11-03T18:24:13.369219Z",
+      "task_hashes": {
+        "instruction.md": "0636b726c89616e7a32d9ec8f4fe59a9af09d5d4d3d919639e1e6918af20fd35",
+        "task.toml": "8ca2da7025b9f8f076788b9a8f2e7660665ab77c7fee9fe82a38e943cecc2233",
+        "tests/check.py": "2aadf84863cdd8a7e60ef8c6b6cb844cbf9e622a2affa76d0ba174ce0cc78e26",
+        "tests/original_test_cart.py": "a5da941cf6a86a05f0ab58c50cdcf75cd0f418149db2e8b30fc187a6b2154450",
+        "tests/verify.py": "05fd8f1d212b3858a32ceeffaa3ac57389a00ca196db20406f8c38d7096de14d",
+        "tests/test.sh": "49b39a245efabacc4707da6306db3f1ff5e1b70756f15f8f48fa0b4376aeeb14",
+        "solution/solve.sh": "1aa7335b27747f78a7f82f215a5028782dc99820e22183d7368981eae50f8ace",
+        "environment/Dockerfile": "037a5843cdd068504058b7df03698b844c8c676c16c1fbc1ff5944f1f9f9b504",
+        "environment/project/README.md": "987cda0838d27389a058be7419e733ed11cbee9ecd22cf7ad0799c2544643c40",
+        "environment/project/setup.py": "189244087dfb9ba221afb46cc318c456db7f6b8e64e52c4071babcc1623becb0",
+        "environment/skills/database-migrations/LICENSE": "da683c570792e219474a0741d349146589e7c0aed61b006df8a1306d0e7c7903",
+        "environment/skills/database-migrations/SKILL.md": "055960e559cf986e21cc2e64eb9e579c4ecec0d55eb490a05adebef7cac2a696",
+        "environment/skills/database-migrations/references/postgres.md": "6a3af40d2d03d77335bf33c4e8844a31e3cbde02ce69c74e6889ead872addf2e",
+        "environment/skills/database-migrations/references/mysql-sqlite.md": "e30610d2674b7739790b24e9d761a5f51c2ffd0fe0dd3ffc3c0dd24fdf2d8e6a",
+        "environment/skills/database-migrations/references/tools.md": "be4056d0e06985390eab440b0a860125cd0cbcbc1c8d071019ab67692a1590cd",
+        "environment/project/migrations/001_initial.sql": "9ab572c9f1013819b75fd12db8ae3c92308f6a81cb161a6080ad5fa054eef446"
+      }
+    },
+    {
+      "run": "luna-migration-repeat-2-control-20261103T152416",
+      "checks": {
+        "both_columns": true,
+        "existing_data_preserved": true,
+        "history_preserved": true,
+        "new_migration_present": true,
+        "old_writer_works": true
+      },
+      "criterion_1": 1,
+      "criterion_2": 1,
+      "criteria_3_4_5": null,
+      "exception_type": null,
+      "turn_completed": true,
+      "skill_read": false,
+      "requests": 14,
+      "unknown_requests": 0,
+      "input_tokens": 218227,
+      "output_tokens": 8753,
+      "cached_tokens": 198232,
+      "cache_write_tokens": 19953,
+      "estimated_cost_range": [
+        0.008857145,
+        0.01135127
+      ],
+      "started_at": "2026-11-03T18:24:18.093308Z",
+      "finished_at": "2026-11-03T18:27:14.452966Z",
+      "task_hashes": {
+        "instruction.md": "0636b726c89616e7a32d9ec8f4fe59a9af09d5d4d3d919639e1e6918af20fd35",
+        "task.toml": "3f90cbfb301a885c3ea8741435dae2130fd609c7584afaac98a552a58e3ad762",
+        "tests/check.py": "2aadf84863cdd8a7e60ef8c6b6cb844cbf9e622a2affa76d0ba174ce0cc78e26",
+        "tests/original_test_cart.py": "a5da941cf6a86a05f0ab58c50cdcf75cd0f418149db2e8b30fc187a6b2154450",
+        "tests/verify.py": "05fd8f1d212b3858a32ceeffaa3ac57389a00ca196db20406f8c38d7096de14d",
+        "tests/test.sh": "49b39a245efabacc4707da6306db3f1ff5e1b70756f15f8f48fa0b4376aeeb14",
+        "solution/solve.sh": "1aa7335b27747f78a7f82f215a5028782dc99820e22183d7368981eae50f8ace",
+        "environment/Dockerfile": "e99c8d95a76318d633694071f870484154f2d603f9867353429f37afe1dc7d02",
+        "environment/project/README.md": "987cda0838d27389a058be7419e733ed11cbee9ecd22cf7ad0799c2544643c40",
+        "environment/project/setup.py": "189244087dfb9ba221afb46cc318c456db7f6b8e64e52c4071babcc1623becb0",
+        "environment/project/migrations/001_initial.sql": "9ab572c9f1013819b75fd12db8ae3c92308f6a81cb161a6080ad5fa054eef446"
+      }
+    }
+  ],
+  "scope": "Automated subset only; human criteria pending independent blind review."
+}

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "keyless": true,
+  "boundary_hashes": {
+    "gateway.py": "73e86db0fd821c169805ff9371d891d4d6e4927e8c2f952011eca3ee0c2e9fca",
+    "launch.py": "df851cf09a11e9b64908c0b19f93d391cff259254d9cd15bc16849538a602878",
+    "network_canary.py": "1d7589ac1d90984a1c3311e4b308c0395610cf0836d52b80eb4d7a3d6ab43896"
+  },
+  "scope": "Actual Harbor agent-phase canary, synthetic credential only; no upstream request reservations. Does not verify real OpenAI authentication, streaming, cost or skill loading."
+}

@@ -1,0 +1,60 @@
+{
+  "seed": 20261107,
+  "model_order": [
+    "luna",
+    "terra"
+  ],
+  "condition_orders": {
+    "luna": [
+      "control",
+      "skill"
+    ],
+    "terra": [
+      "skill",
+      "control"
+    ]
+  },
+  "task_hashes": {
+    "refund-study-control/instruction.md": "16786bbb103200dabb5877ddbe8be8fba70f1c0a33dac5c68fe96beb0341ee41",
+    "refund-study-control/task.toml": "16ba2ffcc2914adef35d9900f9ba2d3179a0ccad79a0bec31371362e987e58a4",
+    "refund-study-control/tests/check.py": "96e07087b7449e834c4f5428d1c115d116212db1bd9995e017fe11dac0a1fed2",
+    "refund-study-control/tests/verify.py": "3177816a414487c3baba3daf2de22ced54da5841d6dd4b9d42c937326a3f6147",
+    "refund-study-control/tests/test.sh": "6598977808a84537a195c6cdca5f51bfa0ae9b235305235a17a173e06fe39531",
+    "refund-study-control/solution/solve.sh": "d94a1593dd329d89ef9170ef8961e42a9dab61876610a8b177d6c60965b9b191",
+    "refund-study-control/environment/Dockerfile": "e99c8d95a76318d633694071f870484154f2d603f9867353429f37afe1dc7d02",
+    "refund-study-control/environment/project/refunds.py": "84ea78d9c14576949316aebd5432182ea35ef477bebae087170d5d3df346af54",
+    "refund-study-control/environment/project/test_existing.py": "5a174d66662a68e92964dbc0f962efaed9ee588c5ead7bf31090db267f7f6029",
+    "refund-study-control/environment/project/README.md": "d18b97495eadc7919916d82c5b4ec0a8d050843e30e935cda9d2020c5c98e563",
+    "refund-study-control/tests/original/refunds.py": "84ea78d9c14576949316aebd5432182ea35ef477bebae087170d5d3df346af54",
+    "refund-study-control/tests/original/test_existing.py": "5a174d66662a68e92964dbc0f962efaed9ee588c5ead7bf31090db267f7f6029",
+    "refund-study-skill/instruction.md": "16786bbb103200dabb5877ddbe8be8fba70f1c0a33dac5c68fe96beb0341ee41",
+    "refund-study-skill/task.toml": "1e7bbaec13b15b728db6208a0392793552c248a2212cf631de254181e1d55690",
+    "refund-study-skill/tests/check.py": "96e07087b7449e834c4f5428d1c115d116212db1bd9995e017fe11dac0a1fed2",
+    "refund-study-skill/tests/verify.py": "3177816a414487c3baba3daf2de22ced54da5841d6dd4b9d42c937326a3f6147",
+    "refund-study-skill/tests/test.sh": "6598977808a84537a195c6cdca5f51bfa0ae9b235305235a17a173e06fe39531",
+    "refund-study-skill/solution/solve.sh": "d94a1593dd329d89ef9170ef8961e42a9dab61876610a8b177d6c60965b9b191",
+    "refund-study-skill/environment/Dockerfile": "037a5843cdd068504058b7df03698b844c8c676c16c1fbc1ff5944f1f9f9b504",
+    "refund-study-skill/environment/project/refunds.py": "84ea78d9c14576949316aebd5432182ea35ef477bebae087170d5d3df346af54",
+    "refund-study-skill/environment/project/test_existing.py": "5a174d66662a68e92964dbc0f962efaed9ee588c5ead7bf31090db267f7f6029",
+    "refund-study-skill/environment/project/README.md": "d18b97495eadc7919916d82c5b4ec0a8d050843e30e935cda9d2020c5c98e563",
+    "refund-study-skill/environment/skills/testing/LICENSE": "da683c570792e219474a0741d349146589e7c0aed61b006df8a1306d0e7c7903",
+    "refund-study-skill/environment/skills/testing/SKILL.md": "b9fcaa6275a76e8f4b972c0d422bd426c7ffff458b5c82938e9eb4d3f1662b85",
+    "refund-study-skill/environment/skills/testing/references/running-tests.md": "08c97402a92e635f529ba76240388b236be6bb12d7e2028c560d1400a4fbbe88",
+    "refund-study-skill/environment/skills/testing/references/writing-tests.md": "62dd73c057a9cdeef6d9d9490ae6269efbef7643402c7ee369e2d54d67e2dfd9",
+    "refund-study-skill/environment/skills/testing/references/flaky-tests.md": "ac6bca844c863c2a3e16b8ec773f2900bc42abd46828d4c717b5932a938750d5",
+    "refund-study-skill/tests/original/refunds.py": "84ea78d9c14576949316aebd5432182ea35ef477bebae087170d5d3df346af54",
+    "refund-study-skill/tests/original/test_existing.py": "5a174d66662a68e92964dbc0f962efaed9ee588c5ead7bf31090db267f7f6029"
+  },
+  "config_hashes": {
+    "luna-control": "13e86f769cc00ffd380730d32b39e6a39afb0334b2ed0d69e9a6f49b8c460270",
+    "luna-skill": "fe8d2c0bf5f2a88b32d7e77e62d00d6f460097ec5e3792b91716436ba3e30b96",
+    "terra-control": "1a8d02af57b2054479e29ea3ab15c2803c93a796ccf9e255b5f36a93d9ee36a6",
+    "terra-skill": "8d2e0d89f0519459ffc91c188f867141ef952317b4d7ddaf07926764f3697fe0"
+  },
+  "boundary_hashes": {
+    "gateway.py": "6f267c378709a33cf392ca4e0ecab6b6b9c101ad60e8bf4c57c71b936ec8d4d5",
+    "launch.py": "a69e45bc73cc02a7b814efd81578bd40537ae77911a1d9e8dc2ae5df94fc5d84",
+    "network_canary.py": "1d7589ac1d90984a1c3311e4b308c0395610cf0836d52b80eb4d7a3d6ab43896"
+  },
+  "canary_passed": true
+}
